@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T09:22:34.690Z",
+  "updatedAt": "2026-12-13T09:22:46.877Z",
   "keys": {
     "TK7Q2FADQ3EBYSV": {
       "days": 7,
@@ -9,5 +9,6 @@
       "days": 30,
       "hwid": null
     }
-  }
+  },
+  "sig": "B3029F6D9C6719ED2C671DB6AEBC339FB2B2977C120BDE63A82798CBED9CE704"
 }
