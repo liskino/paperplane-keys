@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-13T10:30:57.124Z",
+  "updatedAt": "2026-12-13T10:39:42.613Z",
   "keys": {
     "TK7Q2FAN193F6MD": {
       "days": 7,
       "hwid": null
+    },
+    "DF6Q2F99NDJ61WR": {
+      "days": 30,
+      "hwid": null
+    },
+    "MN3R2F9CCBW1DQC": {
+      "days": 90,
+      "hwid": null
+    },
+    "MN3R2F9NHKW2D3M": {
+      "days": 90,
+      "hwid": null
+    },
+    "MN3R2F9NFQHAD5D": {
+      "days": 90,
+      "hwid": null
     }
   },
-  "sig": "B9BAB2A05972703FD9829F98AEF86C5B7E5D6AD4F2C7EFA94E0717CF19EBDD0D"
+  "sig": "9B07828F824DD9ECC1B0F906CDDB75CA7893F595EEA3809CE91D0266DF8514BB"
 }
