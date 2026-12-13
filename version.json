@@ -1,6 +1,6 @@
 {
-  "latest": "1.1.7",
-  "client": "1.1.7",
-  "jar": "mod/paperplane-1.1.7.jar",
-  "notes": "Русский текст восстановлен, вкладка Visuals, ESP с HP и дистанцией"
+  "latest": "1.1.8",
+  "client": "1.1.8",
+  "jar": "mod/paperplane-1.1.8.jar",
+  "notes": "Восстановлен русский текст, вкладка Visuals, ESP с полосой HP и дистанцией, исправлено меню"
 }
