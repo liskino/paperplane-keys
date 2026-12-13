@@ -1,5 +1,22 @@
 {
-  "updatedAt": "2026-12-13T10:22:46.957Z",
-  "keys": {},
-  "sig": "AA5E55B51465584CB60EC6BA0A38AA23206C2FF7139FDC420328CDF832BDE04B"
+  "updatedAt": "2026-12-13T10:23:02.381Z",
+  "keys": {
+    "TK7Q2FADQ3EBYSV": {
+      "days": 7,
+      "hwid": "FC7B87ED90712D35D931E0EF28359741B5B6F216729400645DBFBB86AAD54CD6"
+    },
+    "DF6Q2FA8ZYWHZCY": {
+      "days": 30,
+      "hwid": null
+    },
+    "DF6Q2FAASX51AYB": {
+      "days": 30,
+      "hwid": null
+    },
+    "DF6Q2F99NDJ61WR": {
+      "days": 30,
+      "hwid": null
+    }
+  },
+  "sig": "0F77057EB135D44E9307B95D8FAFCF09B4D85E55874239992E23B07E996C0510"
 }
