@@ -1,6 +1,6 @@
 {
-  "latest": "1.1.5",
-  "client": "1.1.5",
-  "jar": "mod/paperplane-1.1.5.jar",
-  "notes": "Исправлено меню, новая вкладка Visuals, ESP с полосой HP и дистанцией"
+  "latest": "1.1.6",
+  "client": "1.1.6",
+  "jar": "mod/paperplane-1.1.6.jar",
+  "notes": "Исправлен текст установщика и лаунчера, вкладка Visuals, ESP с HP и дистанцией"
 }
