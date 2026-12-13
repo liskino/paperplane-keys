@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T09:22:46.877Z",
+  "updatedAt": "2026-12-13T09:56:11.262Z",
   "keys": {
     "TK7Q2FADQ3EBYSV": {
       "days": 7,
@@ -8,7 +8,11 @@
     "DF6Q2FA8ZYWHZCY": {
       "days": 30,
       "hwid": null
+    },
+    "DF6Q2FAASX51AYB": {
+      "days": 30,
+      "hwid": null
     }
   },
-  "sig": "B3029F6D9C6719ED2C671DB6AEBC339FB2B2977C120BDE63A82798CBED9CE704"
+  "sig": "B9ABD5AF5B177E0DE34656F9B1DEF5DDF4F89430F42CDE89B00AC0F4DEDE0E7A"
 }
