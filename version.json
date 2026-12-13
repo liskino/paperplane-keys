@@ -1,6 +1,6 @@
 {
-  "latest": "1.1.6",
-  "client": "1.1.6",
-  "jar": "mod/paperplane-1.1.6.jar",
-  "notes": "Исправлен текст установщика и лаунчера, вкладка Visuals, ESP с HP и дистанцией"
+  "latest": "1.1.7",
+  "client": "1.1.7",
+  "jar": "mod/paperplane-1.1.7.jar",
+  "notes": "Русский текст восстановлен, вкладка Visuals, ESP с HP и дистанцией"
 }
