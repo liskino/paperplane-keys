@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-13T09:56:11.262Z",
+  "updatedAt": "2026-12-13T10:14:57.371Z",
   "keys": {
+    "DF6Q2F99NDJ61WR": {
+      "days": 30,
+      "hwid": null
+    },
+    "MN3R2F9CCBW1DQC": {
+      "days": 90,
+      "hwid": null
+    },
+    "MN3R2F9NHKW2D3M": {
+      "days": 90,
+      "hwid": null
+    },
+    "MN3R2F9NFQHAD5D": {
+      "days": 90,
+      "hwid": null
+    },
     "TK7Q2FADQ3EBYSV": {
       "days": 7,
       "hwid": "FC7B87ED90712D35D931E0EF28359741B5B6F216729400645DBFBB86AAD54CD6"
@@ -14,5 +30,5 @@
       "hwid": null
     }
   },
-  "sig": "B9ABD5AF5B177E0DE34656F9B1DEF5DDF4F89430F42CDE89B00AC0F4DEDE0E7A"
+  "sig": "0DC09D70E705D9F4847FD2A641A30BF0D47EF8982FC466B7933141CBDDBBFE23"
 }
