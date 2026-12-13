@@ -1,6 +1,6 @@
 {
-    "notes":  "Обновлен ESP: стили, бары здоровья, дистанция",
-    "jar":  "mod/paperplane-1.1.4.jar",
-    "latest":  "1.1.4",
-    "client":  "1.1.4"
+    "notes":  "Исправлено меню, новая вкладка Visuals, ESP с полосой HP и дистанцией",
+    "jar":  "mod/paperplane-1.1.5.jar",
+    "latest":  "1.1.5",
+    "client":  "1.1.5"
 }
