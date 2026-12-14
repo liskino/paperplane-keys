@@ -1,6 +1,6 @@
 {
-  "latest": "1.2.1",
-  "client": "1.2.1",
-  "jar": "mod/paperplane-1.2.1.jar",
-  "notes": "Новое главное меню со свечением, меню на правый/левый Shift и F6"
+  "latest": "1.2.2",
+  "client": "1.2.2",
+  "jar": "mod/paperplane-1.2.2.jar",
+  "notes": "Новые визуалы: Trail (след), Orbit (призраки вокруг цели), ChinaHat, ItemSparkle"
 }
