@@ -1,6 +1,6 @@
 {
-  "latest": "1.2.2",
-  "client": "1.2.2",
-  "jar": "mod/paperplane-1.2.2.jar",
-  "notes": "Новые визуалы: Trail (след), Orbit (призраки вокруг цели), ChinaHat, ItemSparkle"
+  "latest": "1.2.3",
+  "client": "1.2.3",
+  "jar": "mod/paperplane-1.2.3.jar",
+  "notes": "Новый модуль Glow (подсветка игроков сквозь стены)"
 }
