@@ -1,10 +1,14 @@
 {
-  "updatedAt": "2026-12-14T06:18:36.274Z",
+  "updatedAt": "2026-12-19T16:36:40.967Z",
   "keys": {
     "TK7Q2FANHZD82PX": {
       "days": 7,
       "hwid": null
+    },
+    "DF6Q2FG1CQFS5C4": {
+      "days": 30,
+      "hwid": null
     }
   },
-  "sig": "7E83357BD6E279671BB3EAA1E8BFA1BFE312912327F67D8BF9260AE996E53870"
+  "sig": "537A0E12ADAC7D289E56E3C9B563DF5092C3AB38B8EAF5861FA1024FC3B4FEA9"
 }
